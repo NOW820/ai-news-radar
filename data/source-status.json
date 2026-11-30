@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T00:38:06.171972Z",
+  "generated_at": "2026-11-30T09:18:03.321075Z",
   "sites": [
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 671,
+      "duration_ms": 660,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Buzzing",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 159,
+      "duration_ms": 191,
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
@@ -22,23 +22,23 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 181884,
-      "error": "HTTPSConnectionPool(host='iris.findtruman.io', port=443): Max retries exceeded with url: /web/info_flow (Caused by ResponseError('too many 502 error responses'))"
+      "duration_ms": 415,
+      "error": "526 Server Error: <none> for url: https://iris.findtruman.io/web/info_flow"
     },
     {
       "site_id": "bestblogs",
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 436,
+      "duration_ms": 318,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 3032,
-      "duration_ms": 1115,
+      "item_count": 3043,
+      "duration_ms": 1205,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Zeli",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 530,
+      "duration_ms": 543,
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5324,
+      "duration_ms": 5839,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 2074,
+      "duration_ms": 1313,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "AI今日热榜",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 633,
+      "duration_ms": 694,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "NewsNow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 688,
+      "duration_ms": 501,
       "error": "Expecting value: line 1 column 1 (char 0)"
     }
   ],
@@ -93,9 +93,9 @@
   "zero_item_sites": [
     "aihot"
   ],
-  "fetched_raw_items": 3458,
-  "items_before_topic_filter": 1988,
-  "items_in_24h": 95,
+  "fetched_raw_items": 3469,
+  "items_before_topic_filter": 2408,
+  "items_in_24h": 143,
   "rss_opml": {
     "enabled": false,
     "path": null,
